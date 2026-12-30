@@ -326,6 +326,9 @@ try {
   #panel-people .title-group + .title-group { margin-top: 24px; padding-top: 24px; border-top: 1px solid var(--line); }
   #panel-people .tool .role { color: var(--muted); font-size: .88rem; font-weight: 400; line-height: 1.35; }
   #panel-people .go { display: none; }
+  /* The AI assistant's card: its badge in the avatars' colours, its address as a link looks */
+  #panel-people .badge.ai { color: var(--accent); background: #E4ECF4; }
+  #panel-people .assistant .address { margin-top: 4px; color: var(--accent); font-size: .88rem; font-weight: 500; line-height: 1.35; overflow-wrap: anywhere; }
   @media (max-width: 520px) { #panel-people .tools { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; } }
   /* Publications: by year, the newest first, each year its heading and a card of its own, its articles rows with a line
      between them (the user's request, 2026-12-23) */
@@ -722,6 +725,19 @@ try { (function drawResearch() {   // (content not as it should be never stops t
     const group = make("div", "title-group", document.getElementById("panel-people"));
     return [title, make("div", "tools", group)];
   }));
+  // (the group's AI assistant, after its members: no person, so no data-person nor window, its card an email to the group's
+  // mailbox, and an AI badge that says what it is; the user's request, 2026-12-30)
+  {
+    const group = make("div", "title-group", document.getElementById("panel-people"));
+    const card = make("a", "tool person assistant", make("div", "tools", group)), avatar = make("span", "avatar", card), body = make("div", "", card);
+    card.href = "mailto:ddts-assistant@ki.se";
+    avatar.setAttribute("aria-hidden", "true"); avatar.textContent = "RA";
+    const name = make("h3", "", body);
+    say(make("span", "", name), { en: "Research Assistant", sv: "Forskningsassistent" });
+    make("span", "badge ai", name).textContent = "AI";
+    say(make("p", "role", body), { en: "The group\u2019s AI assistant", sv: "Gruppens AI-assistent" });
+    make("p", "address", body).textContent = "ddts-assistant@ki.se";
+  }
   let collaborators = null;
   if (people.some(p => p.collaborator)) {
     const group = make("div", "title-group", document.getElementById("panel-people"));
