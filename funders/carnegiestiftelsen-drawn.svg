@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 44 44" width="44" height="44">
+  <!-- Carnegiestiftelsen's emblem drawn simply by the group: not the emblem itself -->
+  <g fill="#5DB487" stroke="#1F5E44" stroke-width="1">
+    <ellipse cx="22" cy="6.5" rx="3.4" ry="5.2" transform="rotate(0 22 22) rotate(35 22 6.5)"/>
+    <ellipse cx="22" cy="6.5" rx="3.4" ry="5.2" transform="rotate(25.7 22 22) rotate(35 22 6.5)"/>
+    <ellipse cx="22" cy="6.5" rx="3.4" ry="5.2" transform="rotate(51.4 22 22) rotate(35 22 6.5)"/>
+    <ellipse cx="22" cy="6.5" rx="3.4" ry="5.2" transform="rotate(77.1 22 22) rotate(35 22 6.5)"/>
+    <ellipse cx="22" cy="6.5" rx="3.4" ry="5.2" transform="rotate(102.9 22 22) rotate(35 22 6.5)"/>
+    <ellipse cx="22" cy="6.5" rx="3.4" ry="5.2" transform="rotate(128.6 22 22) rotate(35 22 6.5)"/>
+    <ellipse cx="22" cy="6.5" rx="3.4" ry="5.2" transform="rotate(154.3 22 22) rotate(35 22 6.5)"/>
+    <ellipse cx="22" cy="6.5" rx="3.4" ry="5.2" transform="rotate(180 22 22) rotate(35 22 6.5)"/>
+    <ellipse cx="22" cy="6.5" rx="3.4" ry="5.2" transform="rotate(205.7 22 22) rotate(35 22 6.5)"/>
+    <ellipse cx="22" cy="6.5" rx="3.4" ry="5.2" transform="rotate(231.4 22 22) rotate(35 22 6.5)"/>
+    <ellipse cx="22" cy="6.5" rx="3.4" ry="5.2" transform="rotate(257.1 22 22) rotate(35 22 6.5)"/>
+    <ellipse cx="22" cy="6.5" rx="3.4" ry="5.2" transform="rotate(282.9 22 22) rotate(35 22 6.5)"/>
+    <ellipse cx="22" cy="6.5" rx="3.4" ry="5.2" transform="rotate(308.6 22 22) rotate(35 22 6.5)"/>
+    <ellipse cx="22" cy="6.5" rx="3.4" ry="5.2" transform="rotate(334.3 22 22) rotate(35 22 6.5)"/>
+  </g>
+  <circle cx="22" cy="22" r="10.5" fill="#1D3F50" stroke="#fff" stroke-width="1.5"/>
+  <path d="M21 18.6a4.2 4.2 0 1 0 0 6.8M28.4 18.9c-1-1.5-4.4-1.2-4.4.9 0 2.4 4.6 1.7 4.6 4.2 0 2.3-3.9 2.5-4.9.8" fill="none" stroke="#fff" stroke-width="1.7" stroke-linecap="round"/>
+  <g fill="#D4A72C" stroke="#8A6510" stroke-width="1.2" stroke-linejoin="round">
+    <path d="M3 20l-1.5-8 3.5 3 2.5-4.5 2.5 4.5 3.5-3-1.5 8z"/>
+    <path d="M32 20l-1.5-8 3.5 3 2.5-4.5 2.5 4.5 3.5-3-1.5 8z"/>
+    <path d="M17.5 41l-1.5-8 3.5 3 2.5-4.5 2.5 4.5 3.5-3-1.5 8z"/>
+  </g>
+</svg>

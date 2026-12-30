@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 44 44" width="44" height="44">
+  <!-- Löf's logo drawn simply by the group: not the logo itself -->
+  <g fill="none" stroke="#0A6C8C" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M3.5 14.5v15.5h6.5M16.5 13.5h9.5M33.5 30v-15.5h7M33.5 22h5.5"/>
+    <circle cx="21.2" cy="24" r="6"/>
+  </g>
+  <g fill="none" stroke="#2BB8E6" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M3.5 14.5v15.5h6.5M16.5 13.5h9.5M33.5 30v-15.5h7M33.5 22h5.5"/>
+    <circle cx="21.2" cy="24" r="6"/>
+  </g>
+</svg>
