@@ -48,9 +48,9 @@ offer it.
   `h2`, the cards' `h3`. `openAddress` shows a card or a member's window the address names. The Developer section is in
   Tools. **People**: the group's members by title, then under **Collaborators** ("Samarbetspartner") those without an account of the group's (`collaborator`; the user's request, 2026-12-26: co-applicants, co-authors, each added by an admin under People ▸ No Account, never taken from the author lists by themselves), each a card (`.tool.person`, `data-person` its name) with their initials in a circle (`.avatar`),
   name and role (no institution, the user's request, 2026-12-23), those of each title together (by seniority as far as it says it, `RANKS`; those
-  without one last), a line between them, no headings (the user's requests, 2026-12-26); after the members, before the collaborators, the
+  without one last), a line between them, no headings (the user's requests, 2026-12-26); last, below the collaborators too, the
   group's **AI assistant** (`.assistant`, written in `drawResearch`, not the app's: no `data-person`, no window; its card an email to
-  ddts-assistant@ki.se, "Research Assistant" where the others have their role, no name, picture nor AI badge (one for some minutes); the user's requests, 2026-12-30); a member's card opens **their window** (the
+  ddts-assistant@ki.se, "Research assistant" where the others have their role (roles have a capital on the first word alone), a low card, centred, well below the others, no name, picture nor AI badge (one for some minutes); the user's requests, 2026-12-30); a member's card opens **their window** (the
   guidelines' details window, `#people/NAME` in the address, Back closing it; the user's requests, 2026-12-23): their
   photo or initials, role and KI profile ↗, then their **Projects**, **Grants** and **Publications**, the cards in
   those sections whose `data-people` names them (each its title as a link, its details below; "None yet" where none).
