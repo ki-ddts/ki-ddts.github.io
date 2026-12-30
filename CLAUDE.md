@@ -50,7 +50,7 @@ offer it.
   name and role (no institution, the user's request, 2026-12-23), those of each title together (by seniority as far as it says it, `RANKS`; those
   without one last), a line between them, no headings (the user's requests, 2026-12-26); after the members, before the collaborators, the
   group's **AI assistant** (`.assistant`, written in `drawResearch`, not the app's: no `data-person`, no window; its card an email to
-  ddts-assistant@ki.se, with an "AI" badge; the user's request, 2026-12-30); a member's card opens **their window** (the
+  ddts-assistant@ki.se, "Research Assistant" where the others have their role, no name, picture nor AI badge (one for some minutes); the user's requests, 2026-12-30); a member's card opens **their window** (the
   guidelines' details window, `#people/NAME` in the address, Back closing it; the user's requests, 2026-12-23): their
   photo or initials, role and KI profile ↗, then their **Projects**, **Grants** and **Publications**, the cards in
   those sections whose `data-people` names them (each its title as a link, its details below; "None yet" where none).
