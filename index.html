@@ -281,11 +281,8 @@ try {
   .person-dialog .none { margin: 0; color: #767671; font-size: .95rem; }
   .tool .role { color: var(--ink); font-weight: 500; }
   @media (max-width: 520px) { .tool.person { flex-direction: row; align-items: center; } }
-  /* A grant: its funder's logo at the card's left (as a person's photo), a box 44 px high, the logos kept here
-     (funders/NAME), never loaded from the funder's site; none where there is no logo */
+  /* A grant: its words at the card's left, its holders at the right (no logos: the user's request, 2027-01-01) */
   .tool.grant { justify-content: flex-start; }
-  /* (one width for every logo, so the cards' texts line up under each other: 2026-12-26) */
-  .funder { flex: none; display: block; height: 44px; width: 52px; object-fit: contain; }
   @media (max-width: 520px) { .tool.grant { flex-direction: row; align-items: center; } }
   /* The project it funds, a line of its own, a link to the project's window (filled in from data-project; the user's
      request, 2026-12-23) */
@@ -691,14 +688,6 @@ const research = simulated ? simulated.research : await (async () => {
 })();
 
 // The People, Projects, Grants and Publications cards, drawn from it before anything below reads the cards
-// (Löf's and Carnegiestiftelsen's: their logos drawn simply by us, the user's choice, 2026-12-30)
-const LOF = { src: "funders/lof-drawn.svg", width: 44, height: 44 };
-const FUNDER_LOGOS = {
-  "Laerdal Foundation": { src: "funders/laerdal-foundation.png?v=2", width: 45, height: 44 },
-  "Carnegiestiftelsen": { src: "funders/carnegiestiftelsen-drawn.svg", width: 44, height: 44 },
-  "Stiftelsen Guldbyxan": { src: "funders/guldbyxan.svg", width: 44, height: 44 },   // (our own drawing, not its logo)
-  "Löf regionernas ömsesidiga försäkringsbolag": LOF, "Löf": LOF,
-};
 try { (function drawResearch() {   // (content not as it should be never stops the rest of the page)
   const people = research.people || [], projects = research.projects || [], grants = research.grants || [],
         publications = research.publications || [];
@@ -787,11 +776,10 @@ try { (function drawResearch() {   // (content not as it should be never stops t
     return [year, make("div", "tools", part)];
   }));
   grants.forEach(g => {
-    const card = make("div", "tool grant", grantYears.get(g.year || 0)), logo = FUNDER_LOGOS[g.funder];
+    const card = make("div", "tool grant", grantYears.get(g.year || 0));
     if (g.year) card.dataset.year = g.year;   // (said in the windows' lists, which have no year headings)
     card.dataset.people = g.holders.map(personOf).join(" ");
     if (g.project) card.dataset.project = g.project;
-    if (logo) Object.assign(make("img", "funder", card), { alt: "", width: logo.width, height: logo.height, src: logo.src });
     const body = make("div", "", card), line = document.createElement("p");
     // (its funder as its title, the amount below; the other way round for some hours on 2026-12-26, the user leaving the choice
     // to Claude, who chose the funder: what tells grants apart)
